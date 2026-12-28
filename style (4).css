@@ -1,0 +1,66 @@
+:root{--cream:#FCF8F1;--ink:#1D2B26;--green:#1F453A;--sage:#7C9A88;--honey:#B9812F;--line:#E7DFCF;--card:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2;color:var(--green);font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(1.75rem,4.6vw,2.6rem);margin:0 0 .6rem}
+h2{font-size:clamp(1.3rem,2.6vw,1.6rem);margin:2.2rem 0 .6rem}
+h3{font-size:1.1rem;margin:1.4rem 0 .4rem}
+p{margin:0 0 1rem}
+a{color:var(--green);text-underline-offset:3px}
+a:hover{color:var(--honey)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header.site{background:var(--cream);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font-family:"Playfair Display",Georgia,serif;font-size:1.22rem;font-weight:600;color:var(--green);text-decoration:none;letter-spacing:.01em}
+.brand span{color:var(--honey)}
+nav.top{display:flex;gap:18px;flex-wrap:wrap;font-size:.94rem}
+nav.top a{text-decoration:none;color:var(--ink)}
+nav.top a:hover{color:var(--honey)}
+.hero{padding:52px 0 34px}
+.hero p.lead{font-size:1.12rem;max-width:56ch;color:#3A4A43}
+.crumbs{font-size:.85rem;color:#6D7A73;margin:18px 0 6px}
+.crumbs a{color:#6D7A73}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px;margin:26px 0 10px;padding:0;list-style:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:1/1;object-fit:cover;width:100%;background:#F2EDE2}
+.card.wide img{aspect-ratio:16/9}
+.card .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{margin:0;font-size:1.06rem}
+.card h3 a{text-decoration:none;color:var(--green)}
+.card p{margin:0;font-size:.92rem;color:#4A5A52}
+.card .price{margin-top:auto;font-weight:600;color:var(--honey);font-size:.95rem}
+.pdp{display:grid;grid-template-columns:1fr;gap:30px;margin:10px 0 40px}
+@media(min-width:800px){.pdp{grid-template-columns:minmax(0,1fr) 400px;align-items:start}}
+.pdp .shot{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pdp .shot img{width:100%}
+.buy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.buy .kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin:0 0 6px}
+.buy .amount{font-family:"Playfair Display",Georgia,serif;font-size:2rem;color:var(--green);margin:0 0 4px}
+.buy .note{font-size:.88rem;color:#5C6B64;margin:0 0 18px}
+.btn{display:block;text-align:center;background:var(--green);color:#FCF8F1;text-decoration:none;padding:15px 18px;border-radius:10px;font-weight:600}
+.btn:hover{background:#16352C;color:#FCF8F1}
+.btn.ghost{background:transparent;color:var(--green);border:1px solid var(--green);margin-top:10px}
+.btn.ghost:hover{background:#F0EADB;color:var(--green)}
+ul.list{padding-left:1.1rem;margin:0 0 1.2rem}
+ul.list li{margin:0 0 .45rem}
+.faq{border-top:1px solid var(--line);margin-top:8px}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0}
+.faq summary{font-weight:600;cursor:pointer;color:var(--green)}
+.faq p{margin:.6rem 0 0;font-size:.96rem}
+.cta-box{background:#F1EBDD;border-radius:16px;padding:22px 24px;margin:30px 0}
+.cta-box h3{margin-top:0}
+.related{margin:34px 0 10px}
+.related ul{padding-left:1.1rem}
+footer.site{background:var(--green);color:#DDE6DF;margin-top:56px;padding:34px 0 40px;font-size:.92rem}
+footer.site a{color:#EAF0E9}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px}
+footer.site h4{font-family:"Playfair Display",Georgia,serif;color:#fff;margin:0 0 10px;font-size:1rem;font-weight:600}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:0 0 6px}
+footer.site .fine{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:.84rem;color:#C2D0C6}
+.note-small{font-size:.85rem;color:#5C6B64}
+.prose{max-width:70ch}
+.prose ul{padding-left:1.15rem}
+.prose li{margin:0 0 .45rem}
